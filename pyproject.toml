@@ -3,7 +3,9 @@ name = "TrainTicketPriceCalculator"
 version = "0.1.0"
 description = ""
 requires-python = "==3.12.*"
-dependencies = []
+dependencies = [
+    "pytest>=9.0.1",
+]
 
 [dependency-groups]
 dev = [
